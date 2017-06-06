@@ -1,4 +1,4 @@
-### How to read the table?
+### How to read the list of datasets?
 | Column | Description |
 | :--- | :--- |
 | datasetTitle | The title of the dataset|  
