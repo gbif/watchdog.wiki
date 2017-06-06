@@ -1,25 +1,3 @@
-### How to read the list of datasets?
-| Column | Description |
-| :--- | :--- |
-| datasetTitle | The title of the dataset|  
-| datasetKey | The GBIF key (UUID) assigned to the dataset | 
-| [datasetType](https://github.com/gbif/gbif-api/blob/master/src/main/java/org/gbif/api/vocabulary/DatasetType.java) | The dataset type: OCCURRENCE, CHECKLIST, SAMPLING_EVENT, METADATA | 
-| hasEndpoints | True if the dataset has an endpoint (access URL), false otherwise. | 
-| numOccurrences | The number of occurrence records the dataset has | 
-| numNameUsages | The number of name usages (taxa) the dataset has - only applies to datasets of type CHECKLIST |
-| installationKey | The GBIF key (UUID) assigned to the installation hosting the dataset | 
-| [installationType](https://github.com/gbif/gbif-api/blob/master/src/main/java/org/gbif/api/vocabulary/InstallationType.java) | The installation type: IPT_INSTALLATION, DIGIR, BIOCASE, TAPIR, HTTP_INSTALLATION | 
-| organisationKey | The GBIF key (UUID) assigned to the organisation publishing/owning the dataset | 
-| organisationTitle | The title of the organisation publishing/owning the dataset | 
-| [participantTitle](http://www.gbif.org/participation/participant-list) | The title of the participant endorsing the dataset |
-| countryOfParticipant | The country where the participant is based | 
-| gbifRegistrationDate | The date the dataset was registered with GBIF | 
-| [mostRecentCrawlEndpointType](https://github.com/gbif/gbif-api/blob/master/src/main/java/org/gbif/api/vocabulary/EndpointType.java) | The type of endpoint last used by GBIF to crawl the dataset | 
-| mostRecentCrawlEndpointUri | The endpoint (access URL) last used by GBIF to crawl the dataset |
-| mostRecentCrawlDate | The date GBIF last crawled the dataset | 
-| mostRecentCrawlStatus | The result (status), the last time GBIF crawled the dataset | 
-| orphaned?(YES/NO) | True if this dataset is orphaned, false otherwise |
-
 ### Participants with Orphaned Datasets
 The table below lists all Participants with orphaned datasets. In total, 61 Participants account for 1665 orphaned datasets. These 1665 orphaned datasets account for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
 
@@ -86,3 +64,25 @@ The table below lists all Participants with orphaned datasets. In total, 61 Part
 | United States | 96 | 46 | 23422039 | 340065232 | 6 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/UnitedStates.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/UnitedStates.tsv) |
 | Wildscreen | 1 | 1 | 0 | 0 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/Wildscreen.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/Wildscreen.tsv) |
 | World Federation for Culture Collections | 19 | 2 | 48913 | 0 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/WorldFederationforCultureCollections.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/WorldFederationforCultureCollections.tsv) |
+
+### How to read the list of datasets?
+| Column | Description |
+| :--- | :--- |
+| datasetTitle | The title of the dataset|  
+| datasetKey | The GBIF key (UUID) assigned to the dataset | 
+| [datasetType](https://github.com/gbif/gbif-api/blob/master/src/main/java/org/gbif/api/vocabulary/DatasetType.java) | The dataset type: OCCURRENCE, CHECKLIST, SAMPLING_EVENT, METADATA | 
+| hasEndpoints | True if the dataset has an endpoint (access URL), false otherwise. | 
+| numOccurrences | The number of occurrence records the dataset has | 
+| numNameUsages | The number of name usages (taxa) the dataset has - only applies to datasets of type CHECKLIST |
+| installationKey | The GBIF key (UUID) assigned to the installation hosting the dataset | 
+| [installationType](https://github.com/gbif/gbif-api/blob/master/src/main/java/org/gbif/api/vocabulary/InstallationType.java) | The installation type: IPT_INSTALLATION, DIGIR, BIOCASE, TAPIR, HTTP_INSTALLATION | 
+| organisationKey | The GBIF key (UUID) assigned to the organisation publishing/owning the dataset | 
+| organisationTitle | The title of the organisation publishing/owning the dataset | 
+| [participantTitle](http://www.gbif.org/participation/participant-list) | The title of the participant endorsing the dataset |
+| countryOfParticipant | The country where the participant is based | 
+| gbifRegistrationDate | The date the dataset was registered with GBIF | 
+| [mostRecentCrawlEndpointType](https://github.com/gbif/gbif-api/blob/master/src/main/java/org/gbif/api/vocabulary/EndpointType.java) | The type of endpoint last used by GBIF to crawl the dataset | 
+| mostRecentCrawlEndpointUri | The endpoint (access URL) last used by GBIF to crawl the dataset |
+| mostRecentCrawlDate | The date GBIF last crawled the dataset | 
+| mostRecentCrawlStatus | The result (status), the last time GBIF crawled the dataset | 
+| orphaned?(YES/NO) | True if this dataset is orphaned, false otherwise |
