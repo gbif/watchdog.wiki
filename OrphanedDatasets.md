@@ -20,6 +20,8 @@
 | mostRecentCrawlStatus | The result (status), the last time GBIF crawled the dataset | 
 | orphaned?(YES/NO) | True if this dataset is orphaned, false otherwise |
 
+### Participants with Orphaned Datasets
+The table below lists all Participants with orphaned datasets. In total, 61 Participants account for 1665 orphaned datasets.
 
 | Participant | # Ds. Offline | # In. Offline | # Occ. Records |  # Occ. Records in Country | % Occ. Records Orphaned | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
