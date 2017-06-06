@@ -1,7 +1,7 @@
 ### Participants with Orphaned Datasets
 The table below lists all Participants with orphaned datasets. In total, 61 Participants account for 1665 orphaned datasets. These 1665 orphaned datasets account for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
 
-| Part. | # Orphans | # Inst. | # Occ. |  # Occ. Total | % Orphaned | | 
+| Part. | #Orphans | #Inst. | #Occ. |  #Occ. Total | %Orphaned | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
 | ASEAN Centre for Biodiversity  | 14 | 3 | 454 | 0 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/ASEANCentreforBiodiversity.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/ASEANCentreforBiodiversity.tsv) |
 | Argentina | 47 | 7 | 513417 | 1351035 | 38 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/Argentina.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/Argentina.tsv) |
