@@ -1,4 +1,4 @@
-| Participant title | # offline datasets | # offline installations | # occurrences |  # occurrences in country | % orphaned |  Link | 
+| Participant Title | # Datasets Offline | # Installations Offline | # Occ. Records |  # Occ. Records in Country | % Occ. Records in Country Orphaned |  Link | 
 | :---         |     ---:      |          ---: |          ---: |          :---: |          :---: |          :---: |
 | Argentina | 1 | 1 | 0 | 1351035 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/Argentina.tsv) / [View](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/Argentina.tsv) |
 | Togo | 4 | 1 | 0 | 8704 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/Togo.tsv) / [View](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/Togo.tsv) |
