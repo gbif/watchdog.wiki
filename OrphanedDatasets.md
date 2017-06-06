@@ -21,7 +21,7 @@
 | orphaned?(YES/NO) | |
 
 
-| Title | # Datasets Offline | # Inst. Offline | # Occ. Records |  # Occ. Records in Country | % Occ. Records Orphaned |  Link | 
+| Participant | # Datasets Offline | # Inst. Offline | # Occ. Records |  # Occ. Records in Country | % Occ. Records Orphaned | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
 | Benin | 3 | 1 | 2822 | 307592 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/Benin.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/Benin.tsv) |
 | Cameroon | 2 | 1 | 4509 | 10523 | 42 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/Cameroon.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/Cameroon.tsv) |
