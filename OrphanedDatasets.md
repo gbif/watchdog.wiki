@@ -21,7 +21,7 @@
 | orphaned?(YES/NO) | True if this dataset is orphaned, false otherwise |
 
 ### Participants with Orphaned Datasets
-The table below lists all Participants with orphaned datasets. In total, 61 Participants account for 1665 orphaned datasets.
+The table below lists all Participants with orphaned datasets. In total, 61 Participants account for 1665 orphaned datasets. These 1665 orphaned datasets account for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
 
 | Participant | # Ds. Offline | # In. Offline | # Occ. Records |  # Occ. Records in Country | % Occ. Records Orphaned | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
