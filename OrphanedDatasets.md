@@ -3,7 +3,7 @@
 ## Introduction
 A dataset becomes orphaned, when its data host no longer has the resources or desire to host it online. In some cases the data host even loses the dataset (e.g. due to server failure), and no other backup exists
 
-GBIFS has identified 1665 candidate orphaned datasets from 61 Nodes accounting for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
+GBIFS has identified 1665 candidate orphaned datasets that couldn't be crawled within the last 6 months. These datasets come from 61 Nodes accounting for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
 
 In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is calling on all Nodes to take part in a campaign to help rescue all orphaned datasets and get them back online. Instructions how to start are below.
 
@@ -14,9 +14,8 @@ Please start by following the instructions under [Phase 1](OrphanedDatasets#phas
 #### Phase 1: Identification [15/06 - 15/07]
 1. Check if your Node is on [list of Nodes with Orphaned Datasets](OrphanedDatasets#nodes-with-orphaned-datasets). Nodes are best placed to identify orphans.
 2. Download and review the Node's list of orphaned datasets. 
-    1. Start by understanding the table - a description of each column is provided [here](OrphanedDatasets#how-to-read-the-list-of-datasets).
-    2. Start by checking if each hosting installation in the list is still online (e.g. check if `mostRecentCrawlEndpointUri` is online). _In the best case scenario_, the installation is just temporarily offline and turning the installation back on will make the datasets it hosts accessible online again. _In the worst case scenario_, the installation is permanently offline and the datasets it hosts are orphaned. 
-    3. If the hosting installation is online, check each dataset it hosts still exists (e.g. check if `mostRecentCrawlEndpointUri` is online). Try to determine why GBIF hasn't been able to crawl it recently (e.g. it has no endpoints, its endpoint no longer resolves, etc). 
+    1. Start by understanding the table - a description of each column is provided [here](OrphanedDatasets#how-to-read-the-list-of-datasets). 
+    2. Then try diagnosing whether each dataset is a true orphan or not. Helpful suggestions for diagnosing datasets are below.  
 3. Update the list: update column `Orphaned?(YES/NO)` for each dataset, indicating which are orphaned datasets and which are temporarily offline.
 4. Send the updated list back to GBIFS (helpdesk@gbif.org) and indicating if your Node is capable of adopting these datasets or requires help from GBIFS. **Note: unless GBIFS hears from the Node by 15/07, it will begin adopting all datasets in the list.**
 #### Phase 2: Adoption [15/07 - 15/09]
@@ -24,7 +23,7 @@ Please start by following the instructions under [Phase 1](OrphanedDatasets#phas
 2. GBIFS/Node publishes and hosts the dataset on a cloud IPT indefinitely, or until its parental ownership rights are reclaimed. Note: GBIFS will open up a cloud IPT to publishers, granting them an account thereby allowing them to curate it themselves.
 
 ### Nodes with Orphaned Datasets
-The table below lists all Nodes with orphaned datasets. For each Node, the number of orphan datasets (**#Orphans**) and the number of problem hosting installations (**#Inst.**) is shown. The table also shown number of occurrence records (**#Occ.**) these datasets account for, relative to the total number of occurrence records in their country (**#Occ. Country**) as a percentage of orphaned occurrence records (**%Occ. Orph.**). It is possible to **View** or **Download** the list of orphaned datasets for that Node. To download, right click the Download link, select "save as.." and save a copy locally. 
+The table below lists all Nodes with potential orphaned datasets. For each Node, the number of orphan datasets (**#Orphans**) and the number of problem hosting installations (**#Inst.**) is shown. The table also shown number of occurrence records (**#Occ.**) these datasets account for, relative to the total number of occurrence records in their country (**#Occ. Country**) as a percentage of orphaned occurrence records (**%Occ. Orph.**). It is possible to **View** or **Download** the list of orphaned datasets for that Node. To download, right click the Download link, select "save as.." and save a copy locally. 
 
 | Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
@@ -90,7 +89,7 @@ The table below lists all Nodes with orphaned datasets. For each Node, the numbe
 | Wildscreen | 1 | 1 | 0 | 0 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/Wildscreen.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/Wildscreen.tsv) |
 | World Federation for Culture Collections | 19 | 2 | 48913 | 0 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/WorldFederationforCultureCollections.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/WorldFederationforCultureCollections.tsv) |
 
-### How to read the list of datasets?
+### How to read the list of orphaned datasets?
 | Column | Description |
 | :--- | :--- |
 | datasetTitle | The title of the dataset|  
@@ -111,3 +110,7 @@ The table below lists all Nodes with orphaned datasets. For each Node, the numbe
 | mostRecentCrawlDate | The date GBIF last crawled the dataset | 
 | mostRecentCrawlStatus | The result (status), the last time GBIF crawled the dataset | 
 | orphaned?(YES/NO) | True if this dataset is orphaned, false otherwise |
+
+### How to diagnose if a dataset has been orphaned?
+1. Start by checking if each hosting installation in the list is still online (e.g. check if `mostRecentCrawlEndpointUri` is online). _In the best case scenario_, the installation is just temporarily offline and turning the installation back on will make the datasets it hosts accessible online again. _In the worst case scenario_, the installation is permanently offline and the datasets it hosts are orphaned. 
+2. If the hosting installation is online, check each dataset it hosts still exists (e.g. check if `mostRecentCrawlEndpointUri` is online). Try to determine why GBIF hasn't been able to crawl it recently (e.g. it has no endpoints, its endpoint no longer resolves, etc).
