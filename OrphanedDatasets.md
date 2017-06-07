@@ -7,7 +7,7 @@ In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is
 
 ## Instructions
 
-Please start by following the instructions under Phase 1 that aims to identify true orphan datasets from those that were temporarily offline. Then proceed to Phase 2 that aims to adopt all orphan datasets to get them hosted back online. 
+Please start by following the instructions under [Phase 1](OrphanedDatasets#phase-1-identification-1506---1507) that aims to identify true orphan datasets from those that were temporarily offline. Then proceed to Phase 2 that aims to adopt all orphan datasets to get them hosted back online. 
 
 #### Phase 1: Identification [15/06 - 15/07]
 1. Check if your Node is on [list of Nodes with Orphaned Datasets](OrphanedDatasets#nodes-with-orphaned-datasets). Nodes are best placed to identify orphans.
