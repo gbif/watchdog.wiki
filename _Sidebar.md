@@ -1,2 +1,2 @@
 + [[Home|Home]]
-+ [[Orphaned Datasets - Adoption Campaign|OrphanedDatasets]]
++ [[Orphaned Datasets|OrphanedDatasets]]
