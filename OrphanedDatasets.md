@@ -3,7 +3,7 @@
 The campaign is divided into two phases:   
 
 #### Phase 1: Identification [15/06 - 15/07]
-1. Check if your Node is on [list of Nodes with Orphaned Datasets](). Nodes are best placed to identify orphans.
+1. Check if your Node is on [list of Nodes with Orphaned Datasets](OrphanedDatasets#nodes-with-orphaned-datasets). Nodes are best placed to identify orphans.
 2. Download and review the Node's list of orphaned datasets. An explanation of the columns is given [here](OrphanedDatasets#how-to-read-the-list-of-datasets)
     1. Start by checking if each hosting installation in the list is still online (e.g. check if mostRecentCrawlEndpointUri is online). _In the best case scenario_, the installation is just temporarily offline and turning the installation back on will make the datasets it hosts accessible online again. _In the worst case scenario_, the installation is permanently offline and the datasets it hosts are orphaned. 
     2. If the hosting installation is online, check each dataset it hosts still exists (e.g. check if mostRecentCrawlEndpointUri is online). Try to determine why GBIF hasn't been able to crawl it recently (e.g. it has no endpoints, its endpoint no longer resolves, etc). 
