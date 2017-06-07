@@ -4,9 +4,10 @@ The campaign is divided into two phases:
 
 #### Phase 1: Identification [15/06 - 15/07]
 1. Check if your Node is on [list of Nodes with Orphaned Datasets](OrphanedDatasets#nodes-with-orphaned-datasets). Nodes are best placed to identify orphans.
-2. Download and review the Node's list of orphaned datasets. An explanation of the columns is given [here](OrphanedDatasets#how-to-read-the-list-of-datasets)
-    1. Start by checking if each hosting installation in the list is still online (e.g. check if mostRecentCrawlEndpointUri is online). _In the best case scenario_, the installation is just temporarily offline and turning the installation back on will make the datasets it hosts accessible online again. _In the worst case scenario_, the installation is permanently offline and the datasets it hosts are orphaned. 
-    2. If the hosting installation is online, check each dataset it hosts still exists (e.g. check if mostRecentCrawlEndpointUri is online). Try to determine why GBIF hasn't been able to crawl it recently (e.g. it has no endpoints, its endpoint no longer resolves, etc). 
+2. Download and review the Node's list of orphaned datasets. 
+    1. Start by understanding the table - a description of each column is provided [here](OrphanedDatasets#how-to-read-the-list-of-datasets).
+    2. Start by checking if each hosting installation in the list is still online (e.g. check if mostRecentCrawlEndpointUri is online). _In the best case scenario_, the installation is just temporarily offline and turning the installation back on will make the datasets it hosts accessible online again. _In the worst case scenario_, the installation is permanently offline and the datasets it hosts are orphaned. 
+    3. If the hosting installation is online, check each dataset it hosts still exists (e.g. check if mostRecentCrawlEndpointUri is online). Try to determine why GBIF hasn't been able to crawl it recently (e.g. it has no endpoints, its endpoint no longer resolves, etc). 
 3. Update the list: update column `Orphaned?(YES/NO)` for each dataset, indicating which are orphaned datasets and which are temporarily offline.
 4. Send the updated list back to GBIFS (helpdesk@gbif.org) and indicating if your Node is capable of adopting these datasets or requires help from GBIFS. Note: unless GBIFS hears from the Node, it will begin adopting all datasets in the list.
 #### Phase 2: Adoption [15/07 - 15/09]
