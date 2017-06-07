@@ -1,2 +1,2 @@
-+ [[Home|Welcome]]
++ [[Home|Home]]
 + [[Get Started|OrphanedDatasets]]
