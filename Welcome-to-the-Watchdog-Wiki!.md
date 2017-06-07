@@ -8,6 +8,6 @@ A dataset becomes orphaned, when its data host no longer has the resources or de
 
 In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is calling on all Nodes to help carry out dataset adoption to rescue all orphaned datasets and get them back online.
 
-Click here to start. 
+Click here to get started. 
 
 
