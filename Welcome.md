@@ -1,6 +1,6 @@
 # Welcome to the Watchdog wiki!
 
-This project functions as a watchful guardian of content in the GBIF network, especially against datasets going offline. Currently there is a campaign to adopt all orphan datasets in the GBIF network.
+The Watchdog project functions as a watchful guardian of content in the GBIF network, especially against datasets going offline. Currently, there is an exciting campaign aimed at adopting all orphan datasets in the GBIF network to ensure they remain accessible online to facilitate their curation as well as make it possible to reproduce research based on the data.  
 
 ## Orphan Datasets Campaign
 
