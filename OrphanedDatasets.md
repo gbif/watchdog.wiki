@@ -15,7 +15,7 @@ Please start by following the instructions under [Phase 1](OrphanedDatasets#phas
 1. Check if your Node is on [list of Nodes with Orphaned Datasets](OrphanedDatasets#nodes-with-orphaned-datasets). Nodes are best placed to identify orphans.
 2. Download and review the Node's list of orphaned datasets. 
     1. Start by understanding the table - a description of each column is provided [here](OrphanedDatasets#how-to-read-the-list-of-datasets). 
-    2. Then try diagnosing whether each dataset is a true orphan or not. Helpful suggestions for diagnosing datasets are below.  
+    2. Then try diagnosing whether each dataset is a true orphan or not using the ways suggested [here](https://github.com/kbraak/watchdog/wiki/OrphanedDatasets#ways-to-diagnose-if-a-dataset-has-been-orphaned-or-not).  
 3. Update the list: update column `Orphaned?(YES/NO)` for each dataset, indicating which are orphaned datasets and which are temporarily offline.
 4. Send the updated list back to GBIFS (helpdesk@gbif.org) and indicating if your Node is capable of adopting these datasets or requires help from GBIFS. **Note: unless GBIFS hears from the Node by 15/07, it will begin adopting all datasets in the list.**
 #### Phase 2: Adoption [15/07 - 15/09]
