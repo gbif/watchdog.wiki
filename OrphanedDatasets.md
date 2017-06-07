@@ -1,4 +1,4 @@
-# Orphaned Datasets - Adoption Campaign
+# Orphaned Datasets
 
 ## Introduction
 A dataset becomes orphaned, when its data host no longer has the resources or desire to host it online. In some cases the data host even loses the dataset (e.g. due to server failure), and no other backup exists
@@ -7,7 +7,7 @@ GBIFS has identified 1665 candidate orphaned datasets from 61 Nodes accounting f
 
 In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is calling on all Nodes to take part in a campaign to help rescue all orphaned datasets and get them back online. Instructions how to start are below.
 
-## Instructions
+## Schedule and Instructions for Adoption
 
 Please start by following the instructions under [Phase 1](OrphanedDatasets#phase-1-identification-1506---1507) that aims to identify true orphan datasets from those that were temporarily offline. Then proceed to [Phase 2](OrphanedDatasets#phase-2-adoption-1507---1509) that aims to adopt all orphan datasets to get them hosted back online. 
 
