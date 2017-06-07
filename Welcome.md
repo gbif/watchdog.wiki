@@ -1,4 +1,4 @@
-Welcome to the Watchdog wiki!
+# Welcome to the Watchdog wiki!
 
 This project functions as a watchful guardian of content in the GBIF network, especially against datasets going offline. Currently there is a campaign to adopt all orphan datasets in the GBIF network.
 
