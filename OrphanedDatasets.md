@@ -1,6 +1,6 @@
 ## Instructions
 
-The campaign is divided into two phases:   
+The campaign is divided into the following two phases:   
 
 #### Phase 1: Identification [15/06 - 15/07]
 1. Check if your Node is on [list of Nodes with Orphaned Datasets](OrphanedDatasets#nodes-with-orphaned-datasets). Nodes are best placed to identify orphans.
