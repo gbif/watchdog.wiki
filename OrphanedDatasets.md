@@ -1,4 +1,17 @@
-### Participants with Orphaned Datasets
+## Instructions
+
+The campaign is divided into two phases:   
+
+#### Phase 1: Identification [15/06 - 15/07]
+1. Check if your Node is on [list of Nodes with Orphaned Datasets](). Nodes are best placed to identify orphans.
+2. Review the Node's list of orphaned datasets.
+3. Update the list: update column `Orphaned?(YES/NO)` for each dataset, indicating which are orphaned datasets and which are temporarily offline.
+4. Send the updated list back to GBIFS (helpdesk@gbif.org) and indicating if your Node is capable of adopting these datasets or requires help from GBIFS. Note: unless GBIFS hears from the Node, it will begin adopting all datasets in the list.
+#### Phase 2: Adoption [15/07 - 15/09]
+1. GBIFS/Node recovers the latest version of the dataset. Note: when the dataset has disappeared, this will require scraping the data from the GBIF index.
+2. GBIFS/Node publishes and hosts the dataset on a cloud IPT indefinitely, or until its parental ownership rights are reclaimed. Note: GBIFS will open up a cloud IPT to publishers, granting them an account thereby allowing them to curate it themselves.
+
+### Nodes with Orphaned Datasets
 The table below lists all Participants with orphaned datasets. In total, 61 Participants account for 1665 orphaned datasets. These 1665 orphaned datasets account for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
 
 | Participant | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
