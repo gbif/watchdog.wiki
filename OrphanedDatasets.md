@@ -1,6 +1,9 @@
 ## Introduction
-As of 7 June 2017, GBIFS identified at 1665 candidate orphaned datasets accounting for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
+A dataset becomes orphaned, when its data host no longer has the resources or desire to host it online. In some cases the data host even loses the dataset (e.g. due to server failure), and no other backup exists
 
+GBIFS has identified 1665 candidate orphaned datasets from 61 Nodes accounting for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
+
+In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is calling on all Nodes to take part in a campaign to help rescue all orphaned datasets and get them back online. Instructions how to start are below.
 
 ## Instructions
 
@@ -19,7 +22,7 @@ The campaign is divided into the following two phases:
 2. GBIFS/Node publishes and hosts the dataset on a cloud IPT indefinitely, or until its parental ownership rights are reclaimed. Note: GBIFS will open up a cloud IPT to publishers, granting them an account thereby allowing them to curate it themselves.
 
 ### Nodes with Orphaned Datasets
-The table below lists all Nodes with orphaned datasets. 
+The table below lists all Nodes with orphaned datasets. The number of orphan datasets (#Orphans) may come from a number of hosting installations (#Inst.) accounting for a number of occurrence records (#Occ.). Relative to the total number of occurrence records in their country (#Occ. Country), the percentage of orphaned occurrence records for that country (%Occ. Orph.) is also shown.  
 
 | Participant | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
