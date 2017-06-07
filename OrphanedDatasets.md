@@ -13,8 +13,8 @@ Please start by following the instructions under [Phase 1](OrphanedDatasets#phas
 1. Check if your Node is on [list of Nodes with Orphaned Datasets](OrphanedDatasets#nodes-with-orphaned-datasets). Nodes are best placed to identify orphans.
 2. Download and review the Node's list of orphaned datasets. 
     1. Start by understanding the table - a description of each column is provided [here](OrphanedDatasets#how-to-read-the-list-of-datasets).
-    2. Start by checking if each hosting installation in the list is still online (e.g. check if mostRecentCrawlEndpointUri is online). _In the best case scenario_, the installation is just temporarily offline and turning the installation back on will make the datasets it hosts accessible online again. _In the worst case scenario_, the installation is permanently offline and the datasets it hosts are orphaned. 
-    3. If the hosting installation is online, check each dataset it hosts still exists (e.g. check if mostRecentCrawlEndpointUri is online). Try to determine why GBIF hasn't been able to crawl it recently (e.g. it has no endpoints, its endpoint no longer resolves, etc). 
+    2. Start by checking if each hosting installation in the list is still online (e.g. check if `mostRecentCrawlEndpointUri` is online). _In the best case scenario_, the installation is just temporarily offline and turning the installation back on will make the datasets it hosts accessible online again. _In the worst case scenario_, the installation is permanently offline and the datasets it hosts are orphaned. 
+    3. If the hosting installation is online, check each dataset it hosts still exists (e.g. check if `mostRecentCrawlEndpointUri` is online). Try to determine why GBIF hasn't been able to crawl it recently (e.g. it has no endpoints, its endpoint no longer resolves, etc). 
 3. Update the list: update column `Orphaned?(YES/NO)` for each dataset, indicating which are orphaned datasets and which are temporarily offline.
 4. Send the updated list back to GBIFS (helpdesk@gbif.org) and indicating if your Node is capable of adopting these datasets or requires help from GBIFS. Note: unless GBIFS hears from the Node, it will begin adopting all datasets in the list.
 #### Phase 2: Adoption [15/07 - 15/09]
@@ -22,9 +22,9 @@ Please start by following the instructions under [Phase 1](OrphanedDatasets#phas
 2. GBIFS/Node publishes and hosts the dataset on a cloud IPT indefinitely, or until its parental ownership rights are reclaimed. Note: GBIFS will open up a cloud IPT to publishers, granting them an account thereby allowing them to curate it themselves.
 
 ### Nodes with Orphaned Datasets
-The table below lists all Nodes with orphaned datasets. The number of orphan datasets (#Orphans) may come from a number of hosting installations (#Inst.) accounting for a number of occurrence records (#Occ.). Relative to the total number of occurrence records in their country (#Occ. Country), the percentage of orphaned occurrence records for that country (%Occ. Orph.) is also shown.  
+The table below lists all Nodes with orphaned datasets. For each Node, the number of orphan datasets (**#Orphans**) and the number of problem hosting installations (**#Inst.**) is shown. The table also shown number of occurrence records (**#Occ.**) these datasets account for, relative to the total number of occurrence records in their country (**#Occ. Country**) as a percentage of orphaned occurrence records (**%Occ. Orph.**). It is possible to **View** or **Download** the list of orphaned datasets for that Node. To download, right click the Download link, select "save as.." and save a copy locally. 
 
-| Participant | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
+| Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
 | ASEAN Centre for Biodiversity  | 14 | 3 | 454 | 0 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/ASEANCentreforBiodiversity.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/ASEANCentreforBiodiversity.tsv) |
 | Argentina | 47 | 7 | 513417 | 1351035 | 38 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/Argentina.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphans/Argentina.tsv) |
