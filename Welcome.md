@@ -4,10 +4,8 @@ The Watchdog project functions as a watchful guardian of content in the GBIF net
 
 ## Orphan Datasets Campaign
 
-A dataset becomes orphaned, when its data host no longer has the resources or desire to host it online. In some cases the data host even loses the dataset (e.g. due to server failure), and no other backup exists
+A dataset becomes orphaned, when its data host no longer has the resources or desire to host it online. In some cases no backup of the dataset exists, for example if the data host even lost the dataset and no backup exists anywhere. In such cases, GBIF.org may host the last remaining version of the data. 
 
-In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is calling on all Nodes to help carry out dataset adoption to rescue all orphaned datasets and get them back online.
-
-Click here to get started. 
+In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is calling on all Nodes to help rescue all orphaned datasets and get them back online! These instructions explain how Nodes can get started!  
 
 
