@@ -16,7 +16,7 @@ GBIFS has identified 1665 candidate orphaned datasets that couldn't be crawled w
 
 In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is calling on all Nodes to take part in a campaign to help rescue all orphaned datasets and get them back online. Instructions how to start are below.
 
-![How datasets become orphaned](https://github.com/kbraak/watchdog/blob/master/OrphansFigure.jpg)
+![How datasets become orphaned](https://github.com/kbraak/watchdog/blob/master/OrphansFigurev2.jpg)
 
 ## Schedule and Instructions for Adoption
 
