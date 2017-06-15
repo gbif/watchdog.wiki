@@ -119,7 +119,7 @@ The table below lists all Nodes with potential orphaned datasets. For each Node,
 | mostRecentCrawlEndpointUri | The endpoint (access URL) last used by GBIF to crawl the dataset |
 | mostRecentCrawlDate | The date GBIF last crawled the dataset | 
 | [mostRecentCrawlStatus](https://github.com/gbif/gbif-api/blob/899b9827329577c33afdfff24bf223d8c59dc564/src/main/java/org/gbif/api/model/crawler/FinishReason.java) | The result (status), the last time GBIF crawled the dataset: NORMAL, USER_ABORT, ABORT, NOT_MODIFIED or UNKNOWN |
-| potentialFalsePositive?(YES/NO) | True if this orphaned dataset is potentially a false positive, false otherwise. A false positive is caused by a [bug in GBIF's crawling service](https://github.com/gbif/crawler/issues/3) that prevents the dataset from being crawled for a long time, even though it's actually online |
+| potentialFalsePositive?(YES/NO) | True if this orphaned dataset is potentially a false positive, false otherwise. A list of causes can be found in the section below explaining [ways to diagnose if a dataset has been orphaned or not](OrphanedDatasets#ways-to-diagnose-if-a-dataset-has-been-orphaned-or-not). |
 | orphaned?(YES/NO) | True if this dataset is orphaned, false otherwise |
 
 ### Ways to diagnose if a dataset has been orphaned or not?
