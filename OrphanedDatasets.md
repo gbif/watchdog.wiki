@@ -12,7 +12,7 @@
 ## Introduction
 A dataset becomes orphaned, when its data host no longer has the resources or desire to host it online. In some cases the data host even loses the dataset (e.g. due to server failure), and no other backup exists
 
-GBIFS has identified 1665 candidate orphaned datasets that couldn't be crawled within the last 6 months. These datasets come from 61 Nodes accounting for 109,336,640 occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
+GBIFS has identified 1597 candidate orphaned datasets that couldn't be crawled within the last 6 months. These datasets come from 60 Nodes accounting for more than 100 million occurrence records or approximately 15% of all occurrence records in GBIF.org. In some cases, 100% of occurrence data published by a country is orphaned. 
 
 In accordance with the GBIF implementation plan (activity 4a) for 2017, GBIFS is calling on all Nodes to take part in a campaign to help rescue all orphaned datasets and get them back online. Instructions how to start are below.
 
