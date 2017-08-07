@@ -8,6 +8,7 @@
 + [[Nodes with Orphaned Datasets|OrphanedDatasets#nodes-with-orphaned-datasets]]
 + [[How to read the list of orphaned datasets?|OrphanedDatasets#how-to-read-the-list-of-orphaned-datasets]]
 + [[Ways to diagnose if a dataset has been orphaned or not?|OrphanedDatasets#ways-to-diagnose-if-a-dataset-has-been-orphaned-or-not]]
++ [[Policy for reclaiming an adopted dataset|OrphanedDatasets#policy-for-reclaiming-an-adopted-dataset]]
 
 ## Introduction
 A dataset becomes orphaned, when its data host no longer has the resources or desire to host it online. In some cases the data host even loses the dataset (e.g. due to server failure), and no other backup exists
