@@ -131,3 +131,15 @@ The table below lists all Nodes with potential orphaned datasets. For each Node,
 **If GBIF tried to crawl the dataset recently and it failed (`mostRecentCrawlStatus=ABORT/UNKNOWN`), then all crawl attempts within the last 6 months will have failed also.** The most likely explanation is that the dataset is offline. To check this, find out if `mostRecentCrawlEndpointUri` resolves or not. Another explanation the crawl may have failed, is that it had data errors and failed validation. These cases require follow-up with the GBIF Helpdesk to investigate why. 
 
 3. **Mind false positives:** datasets that were flagged as potential orphans but are actually online. False positives can happen for example if the installation hosting the dataset suddenly comes back online, or if GBIF's crawlers have [technical problems](https://github.com/gbif/crawler/issues/3) crawling the dataset. 
+
+### Policy for reclaiming an adopted dataset
+
+Post-adoption, the original owner/publisher of a dataset that has been adopted can always reclaim their right to a) curate it and optionally b) host it. 
+
+The goal in reclaiming a dataset is to re-publish the most complete and up-to-date version of the dataset possible. 
+
+Note data may have been lost during adoption, for example in cases when the data was rescued by scraping it from the GBIF.org index. Nevertheless, valuable improvements may still have been made to the dataset. Note the provenance of changes to a dataset is traceable through the repository's versioning system.
+
+Therefore in cases when an orphaned dataset gets replaced with a more up-to-date version, the owner/publisher should seek to preserve all improvements that were applied to the orphaned dataset. Together, the contributors of these improvements should continue to be credited in the dataset metadata. 
+
+When taking over the responsibility of hosting the dataset, the owner/publisher should a) thank its former data hosting centre (adopter) for their assistance and b) request the old dataset version be taken offline. This will ensure that only the actively curated version of the dataset remains online and gets indexed by GBIF. Note the IPT's 'migration' feature can be used to migrate a dataset between two IPTs, otherwise the GBIF Helpdesk is required to update the GBIF Registry.
