@@ -167,4 +167,4 @@ When taking over the responsibility of hosting the dataset, the owner/publisher 
 3. Add the rescued dataset to the IPT's /resources folder 
 4. Restart Tomcat
 5. Login to the IPT as an administrator
-6. Re-publish the resource 
+6. Re-publish the resource. Warning: publication may fail if the dataset never contained unique occurrenceIDs or basisOfRecord values corresponding to the [Darwin Core Type vocabulary](http://rs.gbif.org/vocabulary/dwc/basis_of_record.xml). An easy fix for occurrenceID, is to map it the gbifID source column. An easy fix for basisOfRecord is to use the IPT's translation feature or assign it static value 'Unknown'. 
