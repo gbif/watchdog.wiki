@@ -149,7 +149,7 @@ When taking over the responsibility of hosting the dataset, the owner/publisher 
 ### How to re-publish a rescued dataset using the IPT
 
 1. Get the rescued dataset from GBIFS. Note:
-    1. It will be packaged as an 'IPT resource folder' containing both data and metadata
+    1. It will be packaged as an 'IPT resource folder' containing both data and metadata, named after the GBIF dataset key, e.g. "635d1600-f762-11e1-a439-00145eb45e9a".
     2. Its data consists of all verbatim occurrence data scraped from GBIF.org for that dataset
     3. Its metadata consists of the metadata scraped from GBIF.org, with the following changes:
         1. Added point of contact: Kyle Braak (helpdesk@gbif.org)  
