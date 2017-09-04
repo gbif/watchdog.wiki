@@ -142,7 +142,7 @@ The goal in reclaiming a dataset is to re-publish the most complete and up-to-da
 
 Note data may have been lost during adoption, for example in cases when the data was rescued by scraping it from the GBIF.org index. Nevertheless, valuable improvements may still have been made to the dataset. Note the provenance of changes to a dataset is traceable through the repository's versioning system.
 
-Therefore in cases when an orphaned dataset gets replaced with a more up-to-date version, the owner/publisher should seek to preserve all improvements that were applied to the orphaned dataset. Together, the contributors of these improvements should continue to be credited in the dataset metadata. 
+Therefore in cases when an orphaned dataset gets replaced with a more up-to-date version, the owner/publisher should seek to preserve all improvements that were applied to the orphaned dataset. Together, the contributors of these improvements should continue to be credited in the dataset metadata and possibly even credited in the dataset citation depending on the significance of their contributions. 
 
 When taking over the responsibility of hosting the dataset, the owner/publisher should a) thank its former data hosting centre (adopter) for their assistance and b) request the old dataset version be taken offline. This will ensure that only the actively curated version of the dataset remains online and gets indexed by GBIF. Note the IPT's 'migration' feature can be used to migrate a dataset between two IPTs, otherwise the GBIF Helpdesk is required to update the GBIF Registry.
 
