@@ -146,6 +146,10 @@ Therefore in cases when an orphaned dataset gets replaced with a more up-to-date
 
 When taking over the responsibility of hosting the dataset, the owner/publisher should a) thank its former data hosting centre (adopter) for their assistance and b) request the old dataset version be taken offline. This will ensure that only the actively curated version of the dataset remains online and gets indexed by GBIF. Note the IPT's 'migration' feature can be used to migrate a dataset between two IPTs, otherwise the GBIF Helpdesk is required to update the GBIF Registry.
 
+On the dataset page of the GBIF Portal, changing the host results in changes to the "Host", "Installation" and "Endpoints" as shown in the screenshot below: 
+
+![](https://github.com/kbraak/watchdog/blob/master/PortalRegistrationSection.png)
+
 ### How to re-publish a rescued dataset using the IPT
 
 1. Get the rescued dataset from GBIFS. Note:
