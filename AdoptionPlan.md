@@ -9,8 +9,16 @@ A breakdown of orphan datasets scheduled for adoption in each phase is provided 
 
 ## Phase 1
 
+| Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
+| :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
+| ASEAN Centre for Biodiversity  | 16 | 3 | 722 | 0 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/ASEANCentreforBiodiversity.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphansOct17/ASEANCentreforBiodiversity.tsv) |
+
+
 ## Phase 2
 
+| Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
+| :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
+| ASEAN Centre for Biodiversity  | 16 | 3 | 722 | 0 | 0 | [View](https://github.com/kbraak/watchdog/blob/master/lists/orphans/ASEANCentreforBiodiversity.tsv) / [Download](https://raw.githubusercontent.com/kbraak/watchdog/master/lists/orphansOct17/ASEANCentreforBiodiversity.tsv) |
 
 
 
