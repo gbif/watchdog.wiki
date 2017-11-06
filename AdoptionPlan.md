@@ -1,11 +1,11 @@
 # Plan for adoption
 
-Adoption of orphan datasets will be split into two phases:
+36926 datasets were scanned on 6 Nov 2017. A total of 1004 candidate orphans were found:
 
-1. Adoption of orphan datasets under Nodes that chose not to participate in the campaign **carried out in 2017**. 
-2. Adoption of all remaining orphan datasets **carried out in 2018**, in order to give all participating Nodes more time to finish their investigations. 
-
-A breakdown of orphan datasets scheduled for adoption in each phase is provided below. 
+* 259 datasets from 25 Nodes that never responded during the campaign and will be adopted in 2017 in Phase 1. Each Node's datasets will be hosted in a separate IPT.
+* 579 datasets from 20 Nodes that did respond during the campaign but are being given additional time to rescue their datasets. These datasets will be adopted in 2018 in Phase 2. Similar to Phase 1, and each Node's datasets will be hosted in a separate IPT.
+* 122 datasets with 0 records are excluded as there is no data to rescue
+* 44 datasets that are online but likely just invalid won't be rescued. Rather, Jan will contact their publishers with instructions how to fix their datasets so that it can be indexed by GBIF.
 
 ## Phase 1 (2017)
 
