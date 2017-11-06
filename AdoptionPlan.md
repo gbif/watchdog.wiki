@@ -11,7 +11,7 @@
 
 ## Phase 1 (2017)
 
-259 datasets (254 occurrence datasets with 32.195.679 records and 5 checklists with 588.929 name usages) from 25 Nodes that never responded during the campaign and will be adopted in 2017 in [Phase 1](AdoptionPlan#phase-1-2017). Each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
+259 datasets (254 occurrence datasets with 32.195.679 records and 5 checklists with 588.929 name usages) from 25 Nodes that never responded during the campaign and will be adopted in this phase. Each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
 
 | Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
@@ -44,7 +44,7 @@
 
 ## Phase 2 (2018)
 
-579 datasets (513 occurrence datasets with 35.192.332 records and 66 checklists with 110.317 name usages) from 20 Nodes that did respond during the campaign but are being given additional time to rescue their datasets. These datasets will be adopted in 2018 in [Phase 2](AdoptionPlan#phase-2-2018). Similar to Phase 1, and each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
+579 datasets (513 occurrence datasets with 35.192.332 records and 66 checklists with 110.317 name usages) from 20 Nodes that did respond during the campaign but are being given additional time to rescue their datasets. These datasets will be adopted in 2018 in this phase. Similar to [Phase 1](AdoptionPlan#phase-1-2017), and each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
 
 | Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
