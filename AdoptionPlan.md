@@ -63,7 +63,7 @@ A breakdown of orphan datasets scheduled for adoption in each phase is provided 
 | Spain | 94 | 2 | 2277867 | 24400609 | 9 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Spain.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Spain.tsv) |
 | Sweden | 1 | 1 | 0 | 70770153 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Sweden.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Sweden.tsv) |
 | Switzerland | 3 | 2 | 228052 | 1803364 | 12 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Switzerland.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Switzerland.tsv) |
-
+| **TOTALS** | **579** |  | **35192332** | **110317** |  |  |
 
 ** Requires additional communication because these Nodes or Publishers either a) didn't have any orphan datasets when campaign started or b) weren't contacted directly during campaign
  
