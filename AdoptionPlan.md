@@ -41,7 +41,7 @@ A breakdown of orphan datasets scheduled for adoption in each phase is provided 
 
 | Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
-| Andorra | 7 | 1 | 110719 | 110719 | 100 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Andorra.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Andorra.tsv) |
+| Andorra** | 7 | 1 | 110719 | 110719 | 100 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Andorra.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Andorra.tsv) |
 | Argentina | 3 | 2 | 396658 | 1301326 | 30 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Argentina.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Argentina.tsv) |
 | Belgium | 4 | 3 | 63818 | 20918059 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Belgium.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Belgium.tsv) |
 | Brazil | 53 | 3 | 607443 | 6846493 | 8 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Brazil.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Brazil.tsv) |
@@ -55,7 +55,7 @@ A breakdown of orphan datasets scheduled for adoption in each phase is provided 
 | Mexico | 42 | 3 | 457164 | 6825299 | 6 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Mexico.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Mexico.tsv) |
 | Netherlands | 4 | 1 | 59243 | 27852278 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Netherlands.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Netherlands.tsv) |
 | New Zealand | 1 | 1 | 23593 | 3788610 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/NewZealand.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/NewZealand.tsv) |
-| Participant Node Managers Committee | 54 | 3 | 5833 | 0 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/ParticipantNodeManagersCommittee.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/ParticipantNodeManagersCommittee.tsv) |
+| Participant Node Managers Committee** | 54 | 3 | 5833 | 0 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/ParticipantNodeManagersCommittee.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/ParticipantNodeManagersCommittee.tsv) |
 | Peru | 6 | 4 | 77131 | 82749 | 93 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Peru.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Peru.tsv) |
 | Poland | 95 | 30 | 1619224 | 1619782 | 99 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Poland.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Poland.tsv) |
 | Portugal | 4 | 3 | 26990 | 465487 | 5 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Portugal.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Portugal.tsv) |
@@ -64,5 +64,5 @@ A breakdown of orphan datasets scheduled for adoption in each phase is provided 
 | Switzerland | 3 | 2 | 228052 | 1803364 | 12 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/Switzerland.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/Switzerland.tsv) |
 
 
-
+** Requires additional communication because these Nodes or Publishers either a) didn't have any orphan datasets when campaign started or b) weren't contacted directly during campaign
  
