@@ -2,8 +2,8 @@
 
 36926 datasets were scanned on 6 Nov 2017. A total of 1004 candidate orphans were found:
 
-* 259 datasets from 25 Nodes that never responded during the campaign and will be adopted in 2017 in Phase 1. Each Node's datasets will be hosted in a separate IPT.
-* 579 datasets from 20 Nodes that did respond during the campaign but are being given additional time to rescue their datasets. These datasets will be adopted in 2018 in Phase 2. Similar to Phase 1, and each Node's datasets will be hosted in a separate IPT.
+* 259 datasets (254 occurrence datasets with 32195679 records and 5 checklists with 588929 name usages) from 25 Nodes that never responded during the campaign and will be adopted in 2017 in Phase 1. Each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
+* 579 datasets (513 occurrence datasets with 35192332 records and 66 checklists with 110317 name usages) from 20 Nodes that did respond during the campaign but are being given additional time to rescue their datasets. These datasets will be adopted in 2018 in Phase 2. Similar to Phase 1, and each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
 * 122 datasets with 0 records are excluded as there is no data to rescue
 * 44 datasets that are online but likely just invalid won't be rescued. Rather, Jan will contact their publishers with instructions how to fix their datasets so that it can be indexed by GBIF.
 
