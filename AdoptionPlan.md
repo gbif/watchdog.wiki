@@ -36,7 +36,7 @@ A breakdown of orphan datasets scheduled for adoption in each phase is provided 
 | Taxonomic Databases Working Group | 1 | 1 | 0 | 0 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/TaxonomicDatabasesWorkingGroup.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/TaxonomicDatabasesWorkingGroup.tsv) |
 | United States | 50 | 31 | 14184731 | 351068579 | 4 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/UnitedStates.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/UnitedStates.tsv) |
 | World Federation for Culture Collections | 17 | 2 | 47439 | 0 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/WorldFederationforCultureCollections.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/WorldFederationforCultureCollections.tsv) |
-| **TOTALS** | **254** |  | **25459365** | **588929** |  |  |
+| **TOTALS** | **259** |  | **32195679** | **588929** |  |  |
 
 
 ## Phase 2 (2018)
