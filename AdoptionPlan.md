@@ -1,5 +1,10 @@
 # Plan for adoption
 
+## Table of Contents
++ [[Introduction|AdoptionPlan#introduction]]
++ [[Phase 1 (2017)|AdoptionPlan#phase-1-2017]]
++ [[Phase 2 (2018)|AdoptionPlan#phase-2-2018]]
+
 ## Introduction
 
 36.926 datasets were scanned on 6 Nov 2017. Excluding false positives resulting from the [phantom crawl bug](https://github.com/gbif/crawler/issues/3), a total of 1.004 candidate orphans were found:
