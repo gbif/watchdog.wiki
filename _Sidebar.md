@@ -1,3 +1,3 @@
 + [[Home|Home]]
 + [[Orphaned Datasets|OrphanedDatasets]]
-+ [[Plan for Adoption|AdoptionPlan]]
++ [[Plan for Adoption (Internal GBIFS)|AdoptionPlan]]
