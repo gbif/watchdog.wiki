@@ -1,5 +1,7 @@
 # Plan for adoption
 
+## Introduction
+
 36.926 datasets were scanned on 6 Nov 2017. Excluding false positives resulting from the [phantom crawl bug](https://github.com/gbif/crawler/issues/3), a total of 1.004 candidate orphans were found:
 
 * 259 datasets (254 occurrence datasets with 32.195.679 records and 5 checklists with 588.929 name usages) from 25 Nodes that never responded during the campaign and will be adopted in 2017 in [Phase 1](AdoptionPlan#phase-1-2017). Each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
@@ -8,6 +10,8 @@
 * 44 datasets that are online but likely just invalid won't be rescued. Rather, Jan will contact their publishers with instructions how to fix their datasets so that it can be indexed by GBIF.
 
 ## Phase 1 (2017)
+
+259 datasets (254 occurrence datasets with 32.195.679 records and 5 checklists with 588.929 name usages) from 25 Nodes that never responded during the campaign and will be adopted in 2017 in [Phase 1](AdoptionPlan#phase-1-2017). Each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
 
 | Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
@@ -38,8 +42,9 @@
 | World Federation for Culture Collections | 17 | 2 | 47439 | 0 | 0 | [View](https://github.com/gbif/watchdog/blob/master/lists/orphansOct17/WorldFederationforCultureCollections.tsv) / [Download](https://raw.githubusercontent.com/gbif/watchdog/master/lists/orphansOct17/WorldFederationforCultureCollections.tsv) |
 | **TOTALS** | **259** |  | **32195679** | **588929** |  |  |
 
-
 ## Phase 2 (2018)
+
+579 datasets (513 occurrence datasets with 35.192.332 records and 66 checklists with 110.317 name usages) from 20 Nodes that did respond during the campaign but are being given additional time to rescue their datasets. These datasets will be adopted in 2018 in [Phase 2](AdoptionPlan#phase-2-2018). Similar to Phase 1, and each Node's datasets will be hosted in a separate IPT. Checklists will be adopted only if the downloaded archive can be scraped from GBIF's file system.
 
 | Node | #Orphans | #Inst. | #Occ. |  #Occ. Country | %Occ. Orph. | | 
 | :---         |     ---:      |          ---: |          ---: |          ---: |          ---: |          :--- |
