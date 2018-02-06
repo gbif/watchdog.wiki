@@ -165,7 +165,7 @@ On the dataset page of the GBIF Portal, changing the host results in changes to 
         6. Its version has been reset to 1.0
         7. Added disclaimer to description, explaining the dataset was previously orphaned and how it was rescued.
 2. Configure the IPT:
-    1. Add the dataset's publishing organisation. Its IPT password can be retrieved from the GBIF Helpdesk.
+    1. Add the dataset's publishing organisation (Administration → Organisations → Add). Its IPT password can be retrieved from the GBIF Helpdesk.
     2. Add a user account for the creator of the resource, as provided or helpdesk@gbif.org, to the IPT.
 3. Add the rescued dataset to the IPT's /resources folder 
 4. Restart Tomcat
